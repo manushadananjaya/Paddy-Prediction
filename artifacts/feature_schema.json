@@ -1,0 +1,125 @@
+{
+  "model": "CatBoost",
+  "target": "Total_Production",
+  "features": {
+    "Year": {
+      "dtype": "float",
+      "nullable": true
+    },
+    "Sown_Major": {
+      "dtype": "float",
+      "nullable": true
+    },
+    "Sown_Minor": {
+      "dtype": "float",
+      "nullable": true
+    },
+    "Sown_Rainfed": {
+      "dtype": "float",
+      "nullable": true
+    },
+    "Sown_Total": {
+      "dtype": "float",
+      "nullable": true
+    },
+    "Harvest_Major": {
+      "dtype": "float",
+      "nullable": true
+    },
+    "Harvest_Minor": {
+      "dtype": "float",
+      "nullable": true
+    },
+    "Harvest_Rainfed": {
+      "dtype": "float",
+      "nullable": true
+    },
+    "Harvest_Total": {
+      "dtype": "float",
+      "nullable": true
+    },
+    "Yield_Major": {
+      "dtype": "float",
+      "nullable": true
+    },
+    "Yield_Minor": {
+      "dtype": "float",
+      "nullable": true
+    },
+    "Yield_Rainfed": {
+      "dtype": "float",
+      "nullable": true
+    },
+    "Yield_Avg": {
+      "dtype": "float",
+      "nullable": true
+    },
+    "Nett_Extent": {
+      "dtype": "float",
+      "nullable": true
+    },
+    "Season": {
+      "dtype": "str",
+      "nullable": false,
+      "allowed_values": [
+        "Maha",
+        "Yala"
+      ]
+    },
+    "District": {
+      "dtype": "str",
+      "nullable": false,
+      "allowed_values": [
+        "AMPARA",
+        "ANURADHAPURA",
+        "BADULLA",
+        "BATTICALOA",
+        "COLOMBO",
+        "GALLE",
+        "GAMPAHA",
+        "HAMBANTOTA",
+        "JAFFNA",
+        "KALUTARA",
+        "KANDY",
+        "KEGALLE",
+        "KILLINOCHCHI",
+        "KURUNEGALA",
+        "MAHAWELI",
+        "MAHAWELI_H",
+        "MANNAR",
+        "MATALE",
+        "MATARA",
+        "MONARAGALA",
+        "MULATIVU",
+        "NUWARAELIYA",
+        "POLONNARUWA",
+        "PUTTALAM",
+        "RATNAPURA",
+        "TRINCOMALEE",
+        "UDAWALAWE",
+        "UDA_WALAWE",
+        "VAVUNIYA"
+      ]
+    }
+  },
+  "categorical_features": [
+    "Season",
+    "District"
+  ],
+  "numeric_features": [
+    "Year",
+    "Sown_Major",
+    "Sown_Minor",
+    "Sown_Rainfed",
+    "Sown_Total",
+    "Harvest_Major",
+    "Harvest_Minor",
+    "Harvest_Rainfed",
+    "Harvest_Total",
+    "Yield_Major",
+    "Yield_Minor",
+    "Yield_Rainfed",
+    "Yield_Avg",
+    "Nett_Extent"
+  ]
+}
